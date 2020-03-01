@@ -36,3 +36,4 @@ Access the endpoint in your browser or any client (curl, Insomnia, Postman).
 ```
 http://locahost:7000/hello-world
 ```
+5. Stop the application by pressing `Ctrl + C`.
