@@ -27,3 +27,12 @@ public class HelloWorld {
     }
 }
 ```
+4. Build and run.
+```shell
+$ ./mvnw package
+$ java -jar ./target/<your-app>.jar
+```
+Access the endpoint in your browser or any client (curl, Insomnia, Postman).
+```
+http://locahost:7000/hello-world
+```
