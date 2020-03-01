@@ -16,3 +16,5 @@ Kitty.create(router -> router
    .post(...)
 ).run();
 ```
+***
+[Getting Started](https://github.com/kitty-project/kitty/wiki/Getting-Started) | [Request](https://github.com/kitty-project/kitty/wiki/Request)
