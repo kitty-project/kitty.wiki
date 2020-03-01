@@ -11,3 +11,4 @@ response.status();
 response.status(201);
 response.render("index");
 ```
+[Request](https://github.com/kitty-project/kitty/wiki/Request) | [Home](https://github.com/kitty-project/kitty/wiki/Home)
