@@ -8,7 +8,7 @@ $ ./mvnw install
 2. Create a Maven project and the dependency to the **pom.xml** file.
 ```xml
 <dependency>
-    <groupId>kitty</groupId>
+    <groupId>com.julianjupiter.kitty</groupId>
     <artifactId>kitty</artifactId>
     <version>0.0.1-SNAPSHOT</version>
 </dependency>
@@ -17,7 +17,7 @@ Check out complete [pom.xml](https://github.com/kitty-project/kitty-sample/blob/
 
 3. Create Java class.
 ```java
-import kitty.Kitty;
+import com.julianjupiter.kitty.Kitty;
 
 public class HelloWorld {
     public static void main(String[] args) {
